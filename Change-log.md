@@ -1,4 +1,20 @@
 ## Change log
+* Version 0.5.6
+    * [Cleanup](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/33): Removed progressbar filler
+    * [Feature](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/32): Added: PDF and Excel export
+    * [Bugfix](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/34): Fixed Print button
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/31): Added AGPL licence
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/31): Added Contribution guidelines
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/31): Added PR template
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/31): Added Issue template
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/31): Added Code of Conduct
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/31): Added Wiki
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/21): Moved FAQ to WIKI
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/21): Moved Changelog to WIKI
+    * [Documentation](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/31): Moved Documentation to /Docs
+    * [Cleanup](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/27): Added more code comments
+    * [Cleanup](): Changed Made folders start with uppercase character
+    * [Update](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/27): Replaced (Depricated) ColVis with (replacement) Buttons
 * Version 0.5.5
     * [Bugfix](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/27): Fixed progressbar looking like representing progress. Replaces with a "please wait" bar.
     * [Cleanup](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/7): Removed: most code from legacy search
