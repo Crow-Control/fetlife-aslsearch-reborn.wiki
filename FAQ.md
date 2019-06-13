@@ -2,11 +2,12 @@
 
 Before you report a new issue with FetLife Age/Sex/Location Search, please check to ensure your question is not already addressed in the list below or an issue already exists.
 
-* [Why don't I get any results?](Why don't I get any results?)
+* [Why don't I get any results?](Why-don't-I-get-any-results?)
 * [Can I search in a location other than my own city, state, or country?](#can-i-search-in-a-location-other-than-my-own-city-state-or-country)
 * [I used this script and FetLife banned my account. What gives?](#i-used-this-script-and-fetlife-banned-my-account-what-gives)
 
 ### Why don't I get any results?
+
 There are a few options:
 1. The Fetlife ASL-Search database (the big book of ASL-Search) doesn't include any persons with your "requirements" yet
 2. You are simply searching for someone/something that doesn't exists
