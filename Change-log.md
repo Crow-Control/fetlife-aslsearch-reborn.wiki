@@ -1,4 +1,10 @@
 ## Change log
+* Version 0.5.8
+    * [Bugfix](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/24): Fixed Freezes on some pages 
+    * [Bugfix](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/46): Fixed some profile cards not being scraped 
+    * [Bugfix](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/45): Fixed nothing being scraped to server at all
+    * [Feature](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/47): Added scraping of user avatars 
+    * [Cleanup](): Replaced Paypal url for neater one
 * Version 0.5.7
     * [TODO](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/40): Use Colvis to hide less usefull columns by default
     * [Cleanup](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/39): Removed column selection from search setup
