@@ -1,4 +1,10 @@
 ## Change log
+* Version 0.5.7
+    * [TODO](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/40): Use Colvis to hide less usefull columns by default
+    * [Cleanup](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/39): Removed column selection from search setup
+    * [Bugfix](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/37): Fixed Nicknames not showing in search results
+    * [Feature](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/25): Added option to search for City and/or State/province and/or Country. Instead of only one of those.
+    * [Bugfix](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/41): Fixes some clients not auto-updating
 * Version 0.5.6
     * [Cleanup](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/33): Removed progressbar filler
     * [Feature](https://github.com/Ornias1993/fetlife-aslsearch-reborn/issues/32): Added: PDF and Excel export
