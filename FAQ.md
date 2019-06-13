@@ -2,7 +2,8 @@
 
 Before you report a new issue with FetLife Age/Sex/Location Search, please check to ensure your question is not already addressed in the list below or an issue already exists.
 
-* [Why don't I get any results?](#Why-dont-I-get-any-results?)
+* [Why don't I get any results?](#why-dont-i-get-any-results)
+* [Searching seems to take forever?!](#searching-seems-to-take-forever)
 * [Can I search in a location other than my own city, state, or country?](#can-i-search-in-a-location-other-than-my-own-city-state-or-country)
 * [I used this script and FetLife banned my account. What gives?](#i-used-this-script-and-fetlife-banned-my-account-what-gives)
 
@@ -18,6 +19,11 @@ The solutions is as follows:
 2. Deal with it.
 3. See: [Can I search in a location other than my own city, state, or country?](#can-i-search-in-a-location-other-than-my-own-city-state-or-country)
 
+### Searching seems to take forever?!
+
+Yes, searching with Fetlife ASLSearchs may take a while... Minutes even.
+It, for some odd reason, uses Google Scripts and Google Sheets to process and store data and thats not the best idea ever.
+Just wait for it, grab a coffee... If its not done in 3 minutes try again. Still nothing? please post an Issue-Report!
 
 ### Can I search in a location other than my own city, state, or country?
 
